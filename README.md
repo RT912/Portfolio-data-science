@@ -1,2 +1,14 @@
 # Portfolio-data-science
-    Portfolio Data Science — estimation de la VaR et de la CTE en Python, analyse exploratoire et ACM en R.
+# Portfolio Data Science — Ryan Toukourou
+
+Étudiant en M1 Ingénierie statistique, actuariat et data science (ISADS) à l’Université Paris-Saclay. Ce portfolio présente deux projets collectifs réalisés en licence MIASHS à l’UVSQ.
+
+## Projets
+
+### [Estimation de la VaR et de la CTE — Python](./mesures-risque-python/)
+
+Comparaison d’estimateurs paramétriques et empiriques de la Value at Risk à l’aide de simulations de Monte-Carlo. Le projet comprend une application à des données de sinistres automobiles. Le dossier contient le rapport et une simulation Python reproductible.
+
+### [Analyse exploratoire de données — R](./analyse-donnees-r/)
+
+Étude des associations entre caractéristiques sociodémographiques et circonstances des décès recensés lors d’interventions policières aux États-Unis. Méthodes utilisées — tableaux croisés, tests du χ², V de Cramér et analyse des correspondances multiples (ACM).
