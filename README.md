@@ -19,4 +19,4 @@ Comparaison d’estimateurs paramétriques et empiriques de la Value at Risk à 
 - 95,81 % de la variance expliquée par les deux premiers axes.
 - Python, Pandas, SciPy, Scikit-learn et Seaborn.
 
-[Consulter le projet](./acp-iris/)
+[Consulter le projet](./acp-iris-python/)
