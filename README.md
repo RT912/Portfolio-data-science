@@ -12,3 +12,11 @@ Comparaison d’estimateurs paramétriques et empiriques de la Value at Risk à 
 ### [Analyse exploratoire de données — R](./analyse-donnees-r/)
 
 Étude des associations entre caractéristiques sociodémographiques et circonstances des décès recensés lors d’interventions policières aux États-Unis. Méthodes utilisées — tableaux croisés, tests du χ², V de Cramér et analyse des correspondances multiples (ACM).
+### Analyse exploratoire et ACP — Iris
+
+- Analyse exploratoire et tests statistiques.
+- Réduction de dimension par ACP normée.
+- 95,81 % de la variance expliquée par les deux premiers axes.
+- Python, Pandas, SciPy, Scikit-learn et Seaborn.
+
+[Consulter le projet](./acp-iris/)
