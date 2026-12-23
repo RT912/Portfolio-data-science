@@ -1,7 +1,7 @@
 # Portfolio-data-science
 # Portfolio Data Science — Ryan Toukourou
 
-Étudiant en M1 Ingénierie statistique, actuariat et data science (ISADS) à l’Université Paris-Saclay. Ce portfolio présente deux projets collectifs réalisés en licence MIASHS à l’UVSQ.
+Étudiant en M1 Ingénierie statistique, actuariat et data science (ISADS) à l’Université Paris-Saclay. Ce portfolio présente trois projets réalisés au cours de ma licence MIASHS à l'UVSQ et de mon master ISADS à l'Université Paris-Saclay, illustrant mes compétences en statistiques appliquées, en programmation et en Data Science.
 
 ## Projets
 
